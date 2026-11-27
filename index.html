@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accesos Directos Xiaomi</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: #121212;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 2rem 1rem;
+      gap: 1rem;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      max-width: 320px;
+      padding: 15px;
+      text-align: center;
+      background: #ff6900; /* Naranja Xiaomi */
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 12px;
+      font-size: 16px;
+    }
+    .btn:active {
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Panel de Pruebas - Xiaomi</h2>
+
+  <!-- 1. Configuración Principal -->
+  <a class="btn" href="intent:#Intent;action=android.settings.SETTINGS;end">
+    Abrir Configuración General
+  </a>
+
+  <!-- 2. Ajustes de Wi-Fi -->
+  <a class="btn" href="intent:#Intent;action=android.settings.WIFI_SETTINGS;end">
+    Abrir Wi-Fi
+  </a>
+
+  <!-- 3. Ajustes de Bluetooth -->
+  <a class="btn" href="intent:#Intent;action=android.settings.BLUETOOTH_SETTINGS;end">
+    Abrir Bluetooth
+  </a>
+
+  <!-- 4. Información del Teléfono -->
+  <a class="btn" href="intent:#Intent;action=android.settings.DEVICE_INFO_SETTINGS;end">
+    Acerca del Teléfono
+  </a>
+
+  <!-- 5. Administrador de Aplicaciones -->
+  <a class="btn" href="intent:#Intent;action=android.settings.APPLICATION_SETTINGS;end">
+    Aplicaciones
+  </a>
+
+  <!-- 6. Ajustes específicos de Seguridad / MIUI (puede variar según versión de HyperOS/MIUI) -->
+  <a class="btn" href="intent:#Intent;package=com.android.settings;end">
+    Lanzar Paquete Settings
+  </a>
+
+</body>
+</html>
