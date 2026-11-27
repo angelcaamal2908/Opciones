@@ -40,9 +40,14 @@
 
   <h2>Panel de Pruebas - Xiaomi</h2>
 
-  <!-- Nuevo: Abrir ShareMe (com.xiaomi.midrop) -->
-  <a class="btn shareme" href="intent://com.xiaomi.midrop/#Intent;scheme=android-app;end">
-    Abrir ShareMe
+  <!-- Opción A: Esquema directo de ShareMe (no redirige a Play Store) -->
+  <a class="btn shareme" href="midrop://">
+    Abrir ShareMe (Directo)
+  </a>
+
+  <!-- Opción B: Intent explícito con el esquema midrop -->
+  <a class="btn shareme" href="intent://#Intent;scheme=midrop;package=com.xiaomi.midrop;end">
+    Abrir ShareMe (Intent)
   </a>
 
   <!-- 1. Configuración Principal -->
@@ -70,7 +75,7 @@
     Aplicaciones
   </a>
 
-  <!-- 6. Ajustes específicos de Seguridad / MIUI (puede variar según versión de HyperOS/MIUI) -->
+  <!-- 6. Ajustes específicos de Seguridad / MIUI -->
   <a class="btn" href="intent:#Intent;package=com.android.settings;end">
     Lanzar Paquete Settings
   </a>
