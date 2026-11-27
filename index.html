@@ -28,6 +28,9 @@
       border-radius: 12px;
       font-size: 16px;
     }
+    .btn.shareme {
+      background: #0078ff; /* Azul ShareMe */
+    }
     .btn:active {
       opacity: 0.8;
     }
@@ -36,6 +39,11 @@
 <body>
 
   <h2>Panel de Pruebas - Xiaomi</h2>
+
+  <!-- Nuevo: Abrir ShareMe (com.xiaomi.midrop) -->
+  <a class="btn shareme" href="intent://com.xiaomi.midrop/#Intent;scheme=android-app;end">
+    Abrir ShareMe
+  </a>
 
   <!-- 1. Configuración Principal -->
   <a class="btn" href="intent:#Intent;action=android.settings.SETTINGS;end">
